@@ -1,0 +1,14 @@
+{
+  "functions": {
+    "api/experiences.ts": {
+      "includeFiles": "../data/**"
+    },
+    "api/insights.ts": {
+      "includeFiles": "../data/**"
+    }
+  },
+  "rewrites": [
+    { "source": "/api/(.*)", "destination": "/api/$1" },
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}

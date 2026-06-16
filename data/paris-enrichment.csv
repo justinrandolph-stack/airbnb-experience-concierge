@@ -1,0 +1,955 @@
+id,first_timer_seats,returning_seats,pdp_conversion,l1_category,l2_category,tier,occupancy
+6795152,1313.0,247.0,0.0005176,history and culture,cultural tour,tier 3,0.00315
+6785604,2220.0,356.0,0.0002086,history and culture,cultural tour,tier 3,0.001902
+6783824,973.0,152.0,0.0003676,history and culture,landmark tour,tier 3,0.001161
+394929,4131.0,402.0,0.0003334,food and drink,cooking class,tier 3 legacy,0.003681
+6592620,1056.0,53.0,0.00031620000000000004,history and culture,landmark tour,tier 3,0.004598
+1108552,2294.0,491.0,0.0002356,food and drink,food tour,tier 3 legacy,0.001453
+148925,1472.0,205.0,0.00019449999999999998,food and drink,food tour,tier 3 legacy,0.006298000000000001
+6848955,94.0,18.0,0.0003302,food and drink,cooking class,tier 3,0.009737
+6694759,759.0,61.0,0.0001777,food and drink,dining experience,tier 3,0.0041789999999999996
+531164,975.0,129.0,0.00034930000000000003,food and drink,cooking class,tier 3 legacy,0.002134
+6795063,216.0,32.0,0.00022679999999999998,history and culture,cultural tour,tier 3,0.00021129999999999999
+109865,1468.0,343.0,0.0002637,history and culture,cultural tour,tier 3 legacy,0.005514
+6893953,123.0,24.0,0.00044990000000000004,history and culture,landmark tour,tier 3,0.0025
+1360781,1120.0,195.0,0.0002825,food and drink,tasting experience,tier 3 legacy,0.0026690000000000004
+1019730,760.0,164.0,0.00021229999999999998,food and drink,tasting experience,tier 3 legacy,0.0032
+6936650,135.0,8.0,0.0004984,food and drink,cooking class,tier 3,0.004568
+152134,691.0,154.0,0.0002774,art and design,art workshop,tier 3 legacy,0.003015
+6437290,315.0,111.0,0.0003817,history and culture,live performance,tier 3,0.002978
+6710659,290.0,37.0,0.00041959999999999995,history and culture,museum tour,tier 3,0.0018659999999999998
+853649,840.0,104.0,0.0002065,history and culture,cultural tour,tier 3 legacy,0.0030520000000000005
+6108003,173.0,15.0,0.0004594,history and culture,museum tour,tier 3,0.0026279999999999997
+6934976,43.0,29.0,0.0005422,fitness and wellness,beauty experience,tier 3,0.008625
+6771562,164.0,16.0,0.0002518,history and culture,landmark tour,tier 3,0.001485
+925064,1241.0,225.0,0.0002817,history and culture,cultural tour,tier 3 legacy,0.003416
+6795166,197.0,66.0,0.00035099999999999997,history and culture,cultural tour,tier 3,0.0003117
+453263,294.0,23.0,0.0005136,history and culture,museum tour,tier 3 legacy,0.004439
+5145316,884.0,163.0,0.00020299999999999997,food and drink,cooking class,tier 3 legacy,0.004218
+963857,355.0,111.0,0.0002676,food and drink,food tour,tier 3 legacy,0.002643
+102232,872.0,61.0,0.0002453,history and culture,cultural tour,tier 3 legacy,0.003614
+6914769,43.0,1.0,9.558e-05,history and culture,live performance,tier 3,0.001603
+6876758,84.0,12.0,0.0003577,food and drink,food tour,tier 3,0.001187
+6563330,130.0,18.0,0.0002241,history and culture,landmark tour,tier 3,0.0003792
+6390591,149.0,86.0,0.0003233,food and drink,tasting experience,tier 3,0.000659
+60875,243.0,62.0,0.00037650000000000004,art and design,art workshop,tier 3 legacy,0.004848
+6946939,68.0,33.0,0.0001468,history and culture,live performance,tier 3,0.0008882
+6694749,268.0,73.0,0.0002038,food and drink,dining experience,tier 3,0.002
+6616562,79.0,10.0,0.0007041,history and culture,landmark tour,tier 3,0.0007059
+1110035,275.0,37.0,0.0002572,history and culture,museum tour,tier 3 legacy,0.00019810000000000002
+6875007,61.0,1.0,0.0002893,food and drink,food tour,tier 3,0.0029449999999999997
+113388,638.0,144.0,0.0003501,history and culture,cultural tour,tier 3 legacy,0.00212
+6104917,447.0,342.0,0.000154,history and culture,live performance,tier2,0.004071
+6952041,59.0,24.0,0.0002251,nature and outdoors,water sport experience,tier 3,0.00029319999999999997
+6108045,163.0,116.0,0.00017319999999999998,art and design,art workshop,tier2,0.0007733
+1178490,331.0,69.0,0.0004016,food and drink,cooking class,tier 3 legacy,0.0007763000000000001
+6109371,264.0,20.0,0.0002364,history and culture,museum tour,tier 3,0.003423
+6907383,130.0,19.0,0.0001025,history and culture,cultural tour,tier 3,0.001749
+6326062,93.0,15.0,0.0002758,art and design,shopping and fashion experience,tier 3,0.006207000000000001
+4618669,492.0,163.0,0.00011910000000000001,food and drink,food tour,tier 3 legacy,0.00041029999999999994
+445335,525.0,63.0,0.0002331,history and culture,museum tour,tier 3 legacy,0.0060750000000000005
+6200387,56.0,6.0,0.000287,art and design,art workshop,tier 3,0.0008108
+4742920,152.0,17.0,0.0005137,history and culture,cultural tour,tier 3 legacy,0.0004977
+4461804,425.0,71.0,0.0001496,history and culture,cultural tour,tier 3 legacy,3.571e-05
+391855,470.0,90.0,0.0002989,food and drink,food tour,tier 3 legacy,0.005425999999999999
+6962565,12.0,34.0,0.0002667,food and drink,cooking class,tier 3,0.003121
+6915054,46.0,3.0,6.655e-05,history and culture,landmark tour,tier 3,0.0007342999999999999
+6793682,120.0,16.0,0.0001742,history and culture,cultural tour,tier 3,0.0016289999999999998
+6719427,82.0,9.0,0.0002503,food and drink,food tour,tier 3,0.0006221999999999999
+6710547,79.0,25.0,0.00016240000000000002,history and culture,landmark tour,tier 3,0.0002362
+6592602,119.0,20.0,0.0003571,history and culture,landmark tour,tier 3,0.0004503
+5446691,204.0,100.0,0.0002385,food and drink,cooking class,tier 3,0.0009434
+4835050,312.0,74.0,0.0002044,history and culture,cultural tour,tier 3 legacy,0.000431
+2804911,454.0,51.0,0.00018010000000000001,nature and outdoors,water sport experience,tier 3 legacy,0.0017499999999999998
+2244656,463.0,61.0,0.0001269,history and culture,cultural tour,tier 3 legacy,0.0075
+775545,724.0,137.0,0.0001604,food and drink,tasting experience,tier 3 legacy,0.005259000000000001
+308291,470.0,33.0,0.0002967,history and culture,cultural tour,tier 3 legacy,0.0003195
+6639392,80.0,120.0,0.000104,history and culture,landmark tour,tier2,0.0027689999999999998
+6224243,107.0,22.0,0.0003511,history and culture,landmark tour,tier 3,0.0021709999999999998
+6108822,139.0,81.0,0.0001773,art and design,art workshop,tier2,0.001429
+6008827,285.0,37.0,0.0002558,food and drink,cooking class,tier 3,0.004627
+3671622,201.0,23.0,0.0004539,history and culture,cultural tour,tier 3 legacy,0.0006569
+1552215,311.0,171.0,0.000131,history and culture,cultural tour,tier 3 legacy,0.002868
+445365,175.0,48.0,0.0005249,history and culture,museum tour,tier 3 legacy,0.003368
+6965296,41.0,21.0,0.0001001,history and culture,live performance,tier 3,0.0008293
+6793662,127.0,20.0,0.0001176,food and drink,tasting experience,tier 3,0.001193
+6739273,179.0,21.0,0.0004906,history and culture,museum tour,tier 3,0.0024720000000000002
+6616292,45.0,4.0,0.0005426000000000001,history and culture,landmark tour,tier 3,2.953e-05
+5539643,411.0,48.0,0.000208,history and culture,cultural tour,tier 3,0.001772
+3453100,107.0,10.0,0.0001381,food and drink,food tour,tier 3 legacy,0.002309
+3119414,181.0,28.0,0.0003008,history and culture,museum tour,tier 3 legacy,0.005455
+2777810,141.0,28.0,0.0002933,food and drink,food tour,tier 3 legacy,0.0033729999999999997
+737256,192.0,47.0,0.0001264,food and drink,cooking class,tier 3 legacy,0.0004377
+94196,117.0,16.0,0.00020060000000000002,history and culture,cultural tour,tier 3 legacy,0.0002176
+6944950,5.0,45.0,0.0003673,art and design,art workshop,tier 3,0.008276
+6902651,14.0,13.0,0.0001171,food and drink,tasting experience,tier 3,0.003947
+6870264,35.0,11.0,0.0001652,food and drink,food tour,tier 3,0.0002829
+6694461,198.0,19.0,0.0001821,history and culture,landmark tour,tier 3,0.002419
+6639356,22.0,24.0,0.00015709999999999997,food and drink,food tour,tier2,0.001111
+6159165,20.0,9.0,0.0004624,history and culture,cultural tour,tier 3,9.615e-05
+4825850,106.0,30.0,0.0003201,food and drink,tasting experience,tier 3 legacy,0.0001747
+371951,301.0,52.0,0.00020789999999999998,food and drink,tasting experience,tier 3 legacy,0.005781
+123460,185.0,70.0,0.0002765,history and culture,cultural tour,tier 3 legacy,0.0054
+74139,684.0,71.0,0.000279,history and culture,landmark tour,tier 3 legacy,0.0026969999999999997
+434,465.0,48.0,0.0003416,history and culture,museum tour,tier 3 legacy,0.005245
+425,228.0,56.0,0.00032829999999999996,food and drink,food tour,tier 3 legacy,0.002621
+7000890,0.0,6.0,0.00047620000000000003,history and culture,cultural tour,tier 3,0.0
+6813861,40.0,6.0,0.0001865,history and culture,landmark tour,tier 3,0.000948
+6804794,20.0,3.0,0.00024,history and culture,cultural tour,tier 3,0.001084
+6548740,23.0,8.0,0.0002582,art and design,art workshop,tier 3,0.0003463
+6244675,41.0,38.0,0.0001643,food and drink,tasting experience,tier2,0.001
+6098576,109.0,12.0,0.0003899,history and culture,museum tour,tier 3,0.0005596
+3497050,94.0,8.0,0.00013979999999999998,nature and outdoors,water sport experience,tier 3 legacy,0.00019040000000000002
+1473744,110.0,11.0,0.0003549,history and culture,cultural tour,tier 3 legacy,0.00025
+1442657,247.0,24.0,0.00013010000000000002,history and culture,cultural tour,tier 3 legacy,0.0007289
+1316074,6.0,1.0,0.0007825999999999999,history and culture,cultural tour,tier 3 legacy,0.0002806
+1213333,236.0,28.0,0.0001202,history and culture,cultural tour,tier 3 legacy,0.0014010000000000001
+655236,56.0,10.0,0.000224,history and culture,museum tour,tier 3 legacy,0.003175
+648441,319.0,27.0,0.00022610000000000002,history and culture,museum tour,tier 3 legacy,0.004286
+206230,99.0,17.0,0.0001889,history and culture,cultural tour,tier 3 legacy,0.0008633
+172836,186.0,17.0,0.00029780000000000003,history and culture,museum tour,tier 3 legacy,0.003636
+7032415,16.0,5.0,0.000348,art and design,art workshop,tier 3,0.00018329999999999998
+6984276,38.0,7.0,0.0001993,food and drink,dining experience,tier 3,0.0005183
+6914760,10.0,1.0,0.0001781,history and culture,landmark tour,tier 3,0.0003415
+6878311,40.0,1.0,0.00021260000000000002,history and culture,landmark tour,tier 3,0.0008108
+6838508,44.0,35.0,0.00020830000000000002,art and design,architecture tour,tier2,0.0058330000000000005
+6811448,1.0,20.0,0.0001558,history and culture,cultural tour,tier2,0.0
+6793666,31.0,4.0,0.00021899999999999998,food and drink,tasting experience,tier 3,0.001345
+6698664,58.0,4.0,0.00047840000000000003,history and culture,landmark tour,tier 3,0.0004944
+6686148,19.0,8.0,0.00048669999999999996,history and culture,landmark tour,tier 3,0.0001626
+6596508,37.0,5.0,0.0003483,history and culture,landmark tour,tier 3,0.0004545
+6592689,49.0,7.0,0.0001858,history and culture,landmark tour,tier 3,0.0002041
+6592664,44.0,2.0,0.00016680000000000002,history and culture,landmark tour,tier 3,0.0002697
+6441394,29.0,52.0,0.0001439,art and design,art workshop,tier 3,0.008929
+6101441,129.0,69.0,0.0001651,history and culture,landmark tour,tier2,0.0018
+5850786,144.0,102.0,0.00021250000000000002,history and culture,cultural tour,tier 3,0.0025269999999999997
+5749725,149.0,43.0,0.00014120000000000002,history and culture,live performance,tier2,0.004063
+4203538,94.0,34.0,0.00023140000000000001,food and drink,cooking class,tier 3 legacy,0.0006383
+3560746,116.0,32.0,0.0001202,food and drink,dining experience,tier 3 legacy,0.0002037
+2192929,52.0,27.0,0.0002622,history and culture,cultural tour,tier 3 legacy,0.0007000000000000001
+2146078,50.0,17.0,0.000172,history and culture,cultural tour,tier 3 legacy,0.0008860999999999999
+1949673,27.0,2.0,0.0001527,history and culture,cultural tour,tier 3 legacy,0.0004861
+1190029,20.0,5.0,0.0002469,history and culture,cultural tour,tier 3 legacy,0.0006796
+415505,87.0,9.0,0.0001685,history and culture,landmark tour,tier 3 legacy,0.0001455
+300976,45.0,27.0,0.0002528,history and culture,live performance,tier 3 legacy,3.571e-05
+163338,154.0,2.0,0.00023390000000000002,history and culture,museum tour,tier 3 legacy,0.006623
+42461,105.0,23.0,0.00024219999999999998,food and drink,tasting experience,tier 3 legacy,0.001045
+7033445,9.0,2.0,0.0004036,art and design,shopping and fashion experience,tier 3,0.0
+6976154,10.0,19.0,0.0002929,food and drink,cooking class,tier 3,0.00125
+6973982,11.0,2.0,9.153e-05,food and drink,dining experience,tier 3,4e-05
+6962490,8.0,22.0,0.0002523,food and drink,cooking class,tier 3,0.0008108
+6938479,6.0,15.0,0.00035999999999999997,art and design,art workshop,tier 3,0.002
+6929621,10.0,29.0,6.693e-05,food and drink,cooking class,tier2,0.003
+6907381,42.0,12.0,0.0001087,history and culture,cultural tour,tier 3,0.000519
+6880859,29.0,22.0,0.00021219999999999998,food and drink,tasting experience,tier 3,0.0002027
+6873508,26.0,8.0,0.0004734,history and culture,museum tour,tier 3,0.00021930000000000002
+6731946,30.0,13.0,0.00016570000000000002,history and culture,museum tour,tier 3,5.998e-05
+6688717,48.0,3.0,0.0001205,history and culture,cultural tour,tier 3,0.000202
+6660172,65.0,69.0,6.608e-05,food and drink,cooking class,tier 3,0.0008125000000000001
+6616508,20.0,4.0,0.0001881,history and culture,landmark tour,tier 3,7.991e-05
+6615319,39.0,7.0,0.0003069,history and culture,landmark tour,tier 3,0.00020459999999999999
+6596739,118.0,5.0,0.0002817,history and culture,landmark tour,tier 3,0.0002115
+6592616,218.0,5.0,0.00021020000000000001,history and culture,landmark tour,tier 3,0.00040219999999999996
+6592613,46.0,9.0,0.0002674,history and culture,landmark tour,tier 3,6.0610000000000004e-05
+6158606,37.0,27.0,0.0001681,history and culture,cultural tour,tier 3,0.0
+6110377,25.0,0.0,0.00017989999999999998,history and culture,landmark tour,tier 3,0.00047620000000000003
+6095877,21.0,10.0,0.0002162,food and drink,tasting experience,tier 3,0.0
+4579720,109.0,16.0,0.0002222,history and culture,cultural tour,tier 3 legacy,0.0009701
+4552206,34.0,6.0,0.00020590000000000002,fitness and wellness,workout experience,tier 3 legacy,0.00011520000000000001
+3770581,147.0,19.0,0.0002195,food and drink,cooking class,tier 3 legacy,0.0015079999999999998
+3119451,21.0,6.0,0.0001969,history and culture,cultural tour,tier 3 legacy,0.00125
+2949021,58.0,25.0,0.0001272,nature and outdoors,outdoor experience,tier 3 legacy,0.0015
+2885615,60.0,16.0,0.00021510000000000002,food and drink,food tour,tier 3 legacy,0.000625
+1287458,185.0,11.0,0.0001282,food and drink,cooking class,tier 3 legacy,0.002268
+1110223,59.0,14.0,0.0003077,history and culture,museum tour,tier 3 legacy,0.00028209999999999997
+1036948,19.0,2.0,0.00037789999999999997,food and drink,cooking class,tier 3 legacy,0.001212
+991672,14.0,6.0,0.0002222,history and culture,cultural tour,tier 3 legacy,0.0
+876174,9.0,13.0,0.000101,art and design,art workshop,tier 3 legacy,0.0
+872238,32.0,25.0,0.0001633,history and culture,live performance,tier 3 legacy,0.0006154
+653603,282.0,26.0,0.0003905,history and culture,museum tour,tier 3 legacy,0.006666999999999999
+430205,14.0,10.0,0.0002679,history and culture,cultural tour,tier 3 legacy,0.0002308
+375702,10.0,1.0,0.0003608,history and culture,cultural tour,tier 3 legacy,0.0009778
+295141,13.0,10.0,0.0001238,art and design,art workshop,tier 3 legacy,5e-05
+194157,71.0,21.0,0.0002027,art and design,shopping and fashion experience,tier 3 legacy,0.0008696
+70473,54.0,8.0,0.0001831,food and drink,tasting experience,tier 3 legacy,0.000202
+9567,149.0,19.0,0.0001345,art and design,shopping and fashion experience,tier 3 legacy,0.0030359999999999996
+7039675,6.0,3.0,0.0003297,food and drink,cooking class,tier 3,2.3749999999999998e-05
+6963245,9.0,2.0,0.0005344,art and design,shopping and fashion experience,tier 3,0.0
+6961411,2.0,3.0,0.0002703,art and design,art workshop,tier 3,0.01
+6921635,8.0,14.0,0.00035610000000000004,art and design,art workshop,tier 3,0.003182
+6881908,9.0,6.0,0.0001582,history and culture,museum tour,tier 3,0.0005
+6878317,24.0,8.0,5.486000000000001e-05,food and drink,cooking class,tier 3,0.0007317
+6870207,24.0,2.0,0.0001457,food and drink,food tour,tier 3,0.0001546
+6848908,9.0,2.0,0.0001418,history and culture,landmark tour,tier 3,0.0
+6830945,0.0,7.0,0.0002727,food and drink,cooking class,tier 3,0.0025
+6797681,12.0,4.0,0.000514,food and drink,tasting experience,tier 3,0.0011690000000000001
+6793685,20.0,3.0,0.0002066,history and culture,cultural tour,tier 3,0.0006612
+6782724,28.0,8.0,0.0002612,history and culture,museum tour,tier2,0.009655
+6731854,19.0,17.0,7.787999999999999e-05,history and culture,museum tour,tier 3,2.402e-05
+6712966,41.0,26.0,0.00020219999999999998,history and culture,cultural tour,tier 3,5.952e-05
+6709091,107.0,20.0,5.8250000000000006e-05,food and drink,food tour,tier 3,0.0026829999999999996
+6692197,9.0,0.0,0.000339,art and design,art workshop,tier 3,0.0004167
+6616263,24.0,4.0,0.00020979999999999998,history and culture,landmark tour,tier 3,3.9529999999999996e-05
+6593314,25.0,23.0,0.0002186,fitness and wellness,workout experience,tier 3,0.0002
+6528624,47.0,15.0,0.0002041,food and drink,food tour,tier 3,6.01e-05
+6523094,37.0,6.0,0.0003218,food and drink,cooking class,tier 3,0.002642
+6494750,95.0,48.0,9.046e-05,history and culture,cultural tour,tier2,0.001979
+6480453,53.0,31.0,0.0001645,history and culture,live performance,tier2,0.0007182
+6418428,21.0,5.0,0.0002778,history and culture,cultural tour,tier 3,0.0
+6366132,9.0,12.0,8.929e-05,art and design,art workshop,tier 3,0.0
+6289037,29.0,26.0,0.00020639999999999998,food and drink,tasting experience,tier 3,0.0004945
+6283262,31.0,20.0,5.204e-05,history and culture,museum tour,tier 3,0.004444
+6271563,33.0,6.0,0.00019970000000000003,history and culture,cultural tour,tier 3,0.0006796
+6100182,46.0,3.0,0.00018669999999999998,history and culture,landmark tour,tier 3,0.0004324
+6002252,10.0,5.0,0.0002308,history and culture,cultural tour,tier 3,0.0
+4758358,80.0,25.0,0.00011020000000000001,history and culture,museum tour,tier 3 legacy,0.005
+4682740,30.0,5.0,0.0002256,history and culture,cultural tour,tier 3 legacy,0.0
+3685812,99.0,5.0,0.00018130000000000002,nature and outdoors,water sport experience,tier 3 legacy,0.0007097000000000001
+3462663,144.0,53.0,0.0001228,food and drink,food tour,tier 3 legacy,0.00015769999999999998
+2953633,67.0,41.0,0.00015209999999999998,history and culture,cultural tour,tier 3 legacy,9.677e-05
+2948593,53.0,5.0,0.00010829999999999999,food and drink,food tour,tier 3 legacy,0.0003125
+2343171,31.0,8.0,0.000297,history and culture,cultural tour,tier 3 legacy,0.0
+2245101,16.0,2.0,0.0002273,history and culture,cultural tour,tier 3 legacy,0.00015
+1649827,7.0,5.0,0.00018180000000000003,history and culture,cultural tour,tier 3 legacy,0.0
+1247005,58.0,8.0,0.00016389999999999997,history and culture,cultural tour,tier 3 legacy,0.001333
+1110469,13.0,2.0,0.0001762,history and culture,cultural tour,tier 3 legacy,3.697e-05
+974110,63.0,21.0,0.0003004,history and culture,cultural tour,tier 3 legacy,0.0001154
+937230,11.0,3.0,4.64e-05,nature and outdoors,water sport experience,tier 3 legacy,0.0
+889591,33.0,3.0,0.000106,art and design,art workshop,tier 3 legacy,9.709000000000001e-05
+780361,28.0,14.0,0.0001681,art and design,art workshop,tier 3 legacy,0.0005833
+732597,75.0,6.0,0.0001326,history and culture,cultural tour,tier 3 legacy,4.5199999999999994e-05
+625907,12.0,3.0,0.0002075,history and culture,cultural tour,tier 3 legacy,0.0002555
+601126,101.0,5.0,0.00013780000000000002,history and culture,museum tour,tier 3 legacy,0.009032
+488205,5.0,1.0,0.00032,food and drink,food tour,tier 3 legacy,0.000125
+466072,43.0,15.0,0.0001832,art and design,art workshop,tier 3 legacy,0.002778
+449396,55.0,8.0,0.0003292,history and culture,cultural tour,tier 3 legacy,0.0001333
+405479,5.0,2.0,0.000211,history and culture,cultural tour,tier 3 legacy,0.0004706
+397930,9.0,2.0,0.0003297,history and culture,cultural tour,tier 3 legacy,0.0
+342375,131.0,10.0,0.000283,history and culture,landmark tour,tier 3 legacy,0.000625
+260193,52.0,13.0,0.00010070000000000001,food and drink,cooking class,tier 3 legacy,0.0007843
+208478,102.0,54.0,0.0001274,art and design,art workshop,tier 3 legacy,0.003524
+203871,16.0,8.0,0.00012550000000000001,food and drink,food tour,tier 3 legacy,0.0008284
+156926,26.0,17.0,0.0003571,history and culture,cultural tour,tier 3 legacy,0.0005
+110609,12.0,3.0,0.0003165,history and culture,landmark tour,tier 3 legacy,0.0
+75354,46.0,37.0,0.0001141,history and culture,live performance,tier 3 legacy,0.0008
+7051192,6.0,0.0,0.0004167,food and drink,cooking class,tier 3,0.0002521
+7033169,2.0,8.0,0.0005172,food and drink,tasting experience,tier2,0.001
+7025847,7.0,5.0,0.0002444,art and design,shopping and fashion experience,tier2,0.0008333
+7006109,0.0,11.0,8.264000000000001e-05,art and design,art workshop,tier 3,0.0006452
+7006087,5.0,16.0,9.478999999999999e-05,art and design,art workshop,tier 3,0.004667
+6999406,1.0,3.0,7.193999999999999e-05,art and design,art workshop,tier 3,0.0
+6998758,0.0,1.0,0.0001667,art and design,art workshop,tier 3,0.0
+6982244,4.0,10.0,0.0001456,history and culture,cultural tour,tier2,0.0029170000000000003
+6975458,15.0,23.0,3.15e-05,food and drink,dining experience,tier2,0.00075
+6963638,10.0,9.0,0.0003012,art and design,art workshop,tier 3,0.0012839999999999998
+6963159,3.0,3.0,0.0004255,art and design,gallery tour,tier 3,4.7619999999999995e-05
+6962926,2.0,9.0,0.00025749999999999997,art and design,art workshop,tier 3,0.001875
+6962856,6.0,15.0,9.287999999999999e-05,food and drink,cooking class,tier 3,0.001212
+6961884,6.0,5.0,0.00012009999999999999,art and design,art workshop,tier 3,0.006666999999999999
+6955312,6.0,5.0,0.0001712,food and drink,tasting experience,tier 3,0.00015869999999999998
+6949361,5.0,2.0,0.00018519999999999998,history and culture,live performance,tier 3,3.289e-05
+6944890,1.0,7.0,0.0001325,art and design,art workshop,tier 3,0.0001042
+6944887,3.0,4.0,0.0001531,art and design,art workshop,tier 3,0.003333
+6944696,1.0,13.0,0.0001739,art and design,art workshop,tier 3,0.01
+6931918,1.0,8.0,0.000292,food and drink,tasting experience,tier 3,0.002222
+6929970,7.0,18.0,0.0003846,food and drink,tasting experience,tier 3,0.01
+6929563,9.0,3.0,0.0001367,food and drink,dining experience,tier 3,0.00033329999999999997
+6929091,6.0,7.0,0.0002041,art and design,art workshop,tier 3,0.000625
+6922533,8.0,11.0,6.667e-05,food and drink,dining experience,tier2,0.0
+6920412,6.0,2.0,0.0001471,food and drink,cooking class,tier 3,0.000241
+6915556,3.0,2.0,0.0003191,food and drink,cooking class,tier 3,0.0001478
+6914956,5.0,1.0,0.0001136,history and culture,landmark tour,tier 3,0.0
+6908905,0.0,2.0,8.621e-05,art and design,art workshop,tier 3,0.0
+6893767,6.0,2.0,0.0006452,history and culture,cultural tour,tier 3,0.0001613
+6892816,4.0,0.0,8.264000000000001e-05,food and drink,tasting experience,tier 3,0.0
+6890671,18.0,1.0,0.0001593,nature and outdoors,water sport experience,tier 3,8.779e-05
+6878694,4.0,4.0,0.0002128,fitness and wellness,wellness experience,tier 3,0.0008333
+6878309,8.0,1.0,9.276e-05,history and culture,landmark tour,tier 3,0.0003941
+6876770,22.0,1.0,0.00026880000000000003,food and drink,food tour,tier 3,0.000625
+6875028,12.0,1.0,0.00015,history and culture,cultural tour,tier 3,0.0016669999999999999
+6875023,14.0,20.0,0.0001869,art and design,art workshop,tier 3,0.0017499999999999998
+6870512,0.0,0.0,0.0001282,history and culture,landmark tour,tier 3,0.0002632
+6866335,8.0,7.0,0.00046149999999999994,history and culture,museum tour,tier 3,0.0
+6865318,19.0,17.0,6.263e-05,art and design,art workshop,tier 3,0.0
+6850887,6.0,0.0,0.0003488,food and drink,tasting experience,tier 3,7.246e-05
+6841672,7.0,5.0,0.0002105,history and culture,cultural tour,tier 3,5.319e-05
+6823248,3.0,0.0,9.174e-05,history and culture,cultural tour,tier 3,0.0
+6822388,2.0,0.0,0.0002062,history and culture,museum tour,tier 3,0.0
+6820356,9.0,0.0,9.317e-05,history and culture,cultural tour,tier 3,0.0007000000000000001
+6819334,0.0,3.0,0.0001087,food and drink,cooking class,tier 3,0.005
+6813936,1.0,0.0,0.0001695,history and culture,cultural tour,tier 3,0.0
+6811784,8.0,1.0,0.0002484,history and culture,cultural tour,tier 3,5.952e-05
+6804861,0.0,1.0,6.623000000000001e-05,food and drink,tasting experience,tier 3,0.0
+6797557,2.0,0.0,0.00037039999999999995,food and drink,food tour,tier 3,8.85e-05
+6793670,30.0,7.0,0.00021600000000000002,history and culture,cultural tour,tier 3,0.0008791000000000001
+6793657,6.0,0.0,0.00023810000000000001,history and culture,cultural tour,tier 3,0.0
+6779658,3.0,8.0,7.752e-05,history and culture,museum tour,tier2,0.0
+6771323,7.0,0.0,0.0002459,history and culture,cultural tour,tier 3,0.000125
+6767140,7.0,7.0,0.0001449,food and drink,cooking class,tier 3,4.9500000000000004e-05
+6731503,216.0,20.0,0.0002765,history and culture,museum tour,tier 3,0.0
+6710676,12.0,4.0,6.578999999999999e-05,history and culture,museum tour,tier 3,2.268e-05
+6692450,31.0,27.0,5.6439999999999995e-05,food and drink,dining experience,tier 3,0.0007749
+6692448,86.0,14.0,4.024e-05,food and drink,dining experience,tier 3,0.0006723
+6686093,5.0,1.0,0.000113,history and culture,landmark tour,tier 3,0.0
+6685390,27.0,7.0,0.0001705,history and culture,landmark tour,tier 3,0.0
+6682632,6.0,0.0,0.0001053,history and culture,cultural tour,tier 3,0.0
+6674012,9.0,0.0,0.0005172,history and culture,museum tour,tier 3,0.0
+6648581,38.0,5.0,0.00046980000000000004,history and culture,landmark tour,tier 3,9.393e-05
+6616500,29.0,6.0,5.693e-05,history and culture,landmark tour,tier 3,1.1930000000000001e-05
+6592191,42.0,4.0,8.276e-05,nature and outdoors,water sport experience,tier 3,0.0009031999999999999
+6527686,25.0,10.0,0.0001626,history and culture,cultural tour,tier 3,2.74e-05
+6524426,19.0,10.0,4.587e-05,food and drink,food tour,tier 3,2.3149999999999997e-05
+6523048,4.0,0.0,0.0002273,food and drink,cooking class,tier 3,0.0
+6460552,23.0,4.0,0.0001311,food and drink,food tour,tier 3,4.7619999999999995e-05
+6448666,27.0,30.0,0.0001733,art and design,art workshop,tier 3,9.523999999999999e-05
+6424048,4.0,1.0,0.0001235,art and design,shopping and fashion experience,tier 3,0.0003846
+6415172,36.0,21.0,0.0002449,food and drink,cooking class,tier2,0.002083
+6381797,25.0,10.0,0.0001027,food and drink,tasting experience,tier 3,0.001
+6337290,5.0,1.0,0.0003175,art and design,art workshop,tier 3,0.001176
+6219713,58.0,26.0,0.0001395,history and culture,cultural tour,tier2,0.002656
+6187416,25.0,11.0,8.547e-05,history and culture,cultural tour,tier2,3.333e-05
+6165166,19.0,16.0,0.00045870000000000004,art and design,gallery tour,tier2,0.00020830000000000002
+6110352,210.0,3.0,7.543e-05,history and culture,landmark tour,tier 3,0.001209
+6101593,11.0,3.0,0.0001613,history and culture,landmark tour,tier 3,0.0001261
+6101560,5.0,2.0,0.00021510000000000002,art and design,shopping and fashion experience,tier 3,0.0
+6100183,122.0,34.0,9.979999999999999e-05,history and culture,museum tour,tier 3,0.0
+6098567,15.0,4.0,0.0001087,history and culture,cultural tour,tier 3,4.9500000000000004e-05
+6098507,30.0,20.0,6.536e-05,food and drink,cooking class,tier2,0.0001
+6097857,7.0,3.0,0.000241,history and culture,cultural tour,tier 3,0.0
+6097843,5.0,0.0,0.00027519999999999997,history and culture,cultural tour,tier 3,0.0
+6095478,17.0,7.0,0.0001471,food and drink,food tour,tier 3,0.0
+6094967,38.0,9.0,0.0002632,history and culture,museum tour,tier 3,0.0
+6094243,1.0,5.0,0.0004,history and culture,cultural tour,tier 3,0.0
+6046633,19.0,22.0,0.00027519999999999997,history and culture,cultural tour,tier2,0.008
+5980367,64.0,18.0,0.00026460000000000003,history and culture,cultural tour,tier2,0.0016669999999999999
+5979872,29.0,24.0,0.0002674,history and culture,live performance,tier2,0.002083
+5969903,26.0,35.0,0.0001579,history and culture,cultural tour,tier 3,2.5e-05
+5943023,5.0,11.0,4e-05,food and drink,tasting experience,tier 3,0.0
+5902183,28.0,15.0,0.0001,art and design,art workshop,tier2,0.0008696
+5722175,14.0,8.0,9.709000000000001e-05,history and culture,cultural tour,tier 3,0.0
+5681795,60.0,25.0,9.452000000000001e-05,nature and outdoors,outdoor experience,tier2,0.0002469
+5627798,42.0,10.0,0.0001087,food and drink,tasting experience,tier2,0.0
+5500479,41.0,50.0,0.000155,art and design,art workshop,tier 3,7.963e-05
+5393972,17.0,4.0,3.876e-05,history and culture,cultural tour,tier 3,0.0
+4515427,15.0,4.0,0.0001676,art and design,shopping and fashion experience,tier 3 legacy,6.369e-05
+4275633,187.0,10.0,0.0002557,history and culture,cultural tour,tier 3 legacy,0.00028910000000000003
+4182515,46.0,40.0,8.977e-05,fitness and wellness,beauty experience,tier 3 legacy,0.0005
+3886559,50.0,12.0,0.0004,history and culture,cultural tour,tier 3 legacy,4.149e-05
+3390739,29.0,8.0,9.217e-05,food and drink,tasting experience,tier 3 legacy,0.001455
+3215755,21.0,13.0,8.097e-05,art and design,art workshop,tier 3 legacy,0.0
+3139678,61.0,8.0,0.00012409999999999998,history and culture,cultural tour,tier 3 legacy,0.0003855
+2946300,33.0,12.0,6.427e-05,history and culture,cultural tour,tier 3,3.5969999999999996e-05
+2940491,2.0,1.0,0.0001389,history and culture,cultural tour,tier 3 legacy,0.0007143
+2609692,10.0,5.0,0.0004082,history and culture,cultural tour,tier 3 legacy,0.0
+2561393,180.0,18.0,0.0001462,history and culture,cultural tour,tier 3 legacy,9.39e-05
+1666881,27.0,5.0,0.00018519999999999998,history and culture,cultural tour,tier 3 legacy,0.0001481
+1344073,22.0,17.0,0.0001402,art and design,art workshop,tier 3 legacy,0.0025
+1304455,186.0,14.0,0.00018710000000000002,history and culture,cultural tour,tier 3 legacy,0.0007453
+1287735,41.0,10.0,0.00019109999999999998,food and drink,cooking class,tier 3 legacy,0.0005263
+1242400,50.0,6.0,0.000125,food and drink,cooking class,tier 3 legacy,0.00040649999999999996
+1239711,12.0,0.0,7.518999999999999e-05,history and culture,cultural tour,tier 3 legacy,0.0
+1236192,36.0,20.0,0.0002256,food and drink,cooking class,tier 3 legacy,0.0003846
+1236142,34.0,23.0,8.658e-05,food and drink,cooking class,tier 3 legacy,0.00034619999999999996
+1110290,18.0,4.0,5.6179999999999994e-05,history and culture,landmark tour,tier 3 legacy,8.756999999999999e-05
+860079,6.0,5.0,0.00025,history and culture,cultural tour,tier 3 legacy,0.0
+859720,0.0,1.0,0.000125,art and design,architecture tour,tier 3 legacy,0.0
+781159,32.0,8.0,6.554e-05,food and drink,cooking class,tier 3 legacy,0.001333
+777819,11.0,4.0,6.78e-05,history and culture,cultural tour,tier 3 legacy,0.0002134
+745188,12.0,5.0,0.0001932,history and culture,museum tour,tier 3 legacy,0.0006140000000000001
+698333,27.0,9.0,0.0002239,art and design,shopping and fashion experience,tier 3 legacy,0.0002703
+642942,205.0,63.0,0.00011259999999999999,nature and outdoors,flying experience,tier 3 legacy,0.0002469
+596246,20.0,3.0,0.00036229999999999997,history and culture,cultural tour,tier 3 legacy,0.0
+541549,4.0,9.0,9.464e-05,fitness and wellness,workout experience,tier 3 legacy,0.001154
+467187,44.0,9.0,0.0002581,nature and outdoors,outdoor experience,tier 3 legacy,0.002222
+454999,232.0,13.0,0.00027289999999999997,history and culture,museum tour,tier 3 legacy,0.009000000000000001
+434310,150.0,15.0,0.0001149,history and culture,cultural tour,tier 3 legacy,3.012e-05
+399995,8.0,1.0,0.0001961,history and culture,landmark tour,tier 3 legacy,0.0
+392300,86.0,30.0,0.0002723,food and drink,cooking class,tier 3 legacy,4.808e-05
+369801,2.0,3.0,8.772000000000001e-05,history and culture,cultural tour,tier 3 legacy,0.0
+360180,147.0,40.0,0.0002878,history and culture,cultural tour,tier 3 legacy,0.000119
+331022,29.0,3.0,0.00018350000000000002,history and culture,cultural tour,tier 3 legacy,0.0
+284426,55.0,3.0,0.0001399,history and culture,landmark tour,tier 3 legacy,0.0003929
+252663,81.0,13.0,0.0001259,food and drink,tasting experience,tier 3 legacy,0.00134
+251797,13.0,7.0,9.287999999999999e-05,art and design,art workshop,tier 3 legacy,2.0830000000000002e-05
+238206,15.0,9.0,0.0002857,history and culture,cultural tour,tier 3 legacy,0.0004167
+235009,2.0,0.0,0.0001205,nature and outdoors,outdoor experience,tier 3 legacy,9.119e-05
+209636,16.0,4.0,0.0001887,art and design,shopping and fashion experience,tier 3 legacy,0.0006666999999999999
+203141,62.0,15.0,8.475e-05,food and drink,food tour,tier 3 legacy,0.0005405
+189058,12.0,15.0,5.3049999999999995e-05,nature and outdoors,outdoor experience,tier 3 legacy,0.0002432
+141175,48.0,8.0,0.0001873,history and culture,cultural tour,tier 3 legacy,0.0
+138582,279.0,14.0,0.00012409999999999998,history and culture,museum tour,tier 3 legacy,0.003148
+82933,78.0,18.0,0.000105,food and drink,food tour,tier 3 legacy,0.002197
+71989,37.0,8.0,0.0002232,art and design,shopping and fashion experience,tier 3 legacy,0.0001429
+35352,5.0,6.0,0.0001786,food and drink,food tour,tier 3 legacy,0.0
+7165,3.0,0.0,0.0001282,history and culture,landmark tour,tier 3 legacy,0.0
+7057480,4.0,1.0,0.0001754,food and drink,food tour,tier 3,7.143e-05
+7049237,9.0,14.0,0.0008251,food and drink,cooking class,tier 3,0.008636
+7049039,0.0,1.0,0.0,food and drink,cooking class,tier 3,0.0
+7047179,1.0,13.0,0.0002206,art and design,art workshop,tier 3,0.0005556
+7046981,0.0,0.0,0.0,history and culture,cultural tour,tier 3,0.0
+7043381,0.0,0.0,0.0,food and drink,tasting experience,tier 3,0.0
+7041693,6.0,2.0,0.00015209999999999998,food and drink,cooking class,tier 3,0.0
+7040194,0.0,0.0,0.0,food and drink,food tour,tier 3,0.0
+7039931,1.0,0.0,0.0001,art and design,art workshop,tier 3,0.0
+7039926,3.0,0.0,0.0001754,food and drink,food tour,tier 3,3.617e-05
+7037797,0.0,2.0,0.0001399,food and drink,tasting experience,tier 3,0.00033329999999999997
+7037704,0.0,4.0,0.0,food and drink,tasting experience,tier 3,0.0
+7037678,0.0,0.0,0.0,food and drink,tasting experience,tier 3,0.0
+7037584,0.0,0.0,0.0,food and drink,tasting experience,tier 3,0.0
+7037180,0.0,0.0,0.0,history and culture,cultural tour,tier 3,0.0
+7035612,0.0,0.0,0.0,history and culture,museum tour,tier 3,0.0
+7035566,0.0,0.0,0.0,history and culture,museum tour,tier 3,0.0
+7035497,0.0,0.0,0.0,history and culture,landmark tour,tier 3,0.0
+7035423,7.0,3.0,8.368e-05,food and drink,cooking class,tier 3,0.0006666999999999999
+7029964,0.0,0.0,0.0,art and design,art workshop,tier 3,0.0
+7028180,2.0,8.0,0.0001961,art and design,art workshop,tier 3,0.0001538
+7026216,0.0,0.0,0.0,history and culture,cultural tour,tier 3,0.0
+7026046,1.0,5.0,0.0001,art and design,art workshop,tier 3,0.0
+7021581,2.0,2.0,0.0,art and design,art workshop,tier 3,0.0
+7015015,2.0,1.0,8.13e-05,art and design,art workshop,tier 3,0.0
+7013131,0.0,0.0,0.0,history and culture,museum tour,tier 3,0.0
+7013088,1.0,5.0,0.0001107,food and drink,cooking class,tier 3,0.0008333
+7013050,0.0,0.0,0.0,history and culture,cultural tour,tier 3,0.0
+7012944,2.0,0.0,0.0,history and culture,museum tour,tier 3,0.0
+7012853,0.0,1.0,0.0,food and drink,tasting experience,tier 3,0.0
+7012812,0.0,0.0,0.0,history and culture,museum tour,tier 3,0.0
+7011835,0.0,0.0,0.0,history and culture,landmark tour,tier 3,0.0
+7011572,0.0,0.0,0.0,history and culture,landmark tour,tier 3,0.0
+7011477,0.0,0.0,0.0,history and culture,museum tour,tier 3,0.0
+7011185,1.0,2.0,0.0,food and drink,cooking class,tier 3,0.0
+7002658,0.0,0.0,0.0,art and design,gallery tour,tier 3,0.0
+7000754,0.0,0.0,0.0,nature and outdoors,water sport experience,tier 3,0.0
+6997726,2.0,3.0,1.98e-05,art and design,gallery tour,tier 3,0.0
+6993148,0.0,0.0,0.0,art and design,art workshop,tier 3,0.0
+6988893,0.0,0.0,0.0,food and drink,cooking class,tier 3,0.0
+6988666,1.0,0.0,0.0001235,history and culture,museum tour,tier 3,0.0
+6987255,3.0,10.0,0.0,food and drink,food tour,tier 3,0.0
+6983029,0.0,0.0,0.0,history and culture,museum tour,tier 3,0.0
+6979539,13.0,16.0,5.587e-05,food and drink,cooking class,tier 3,0.00018519999999999998
+6978992,0.0,0.0,0.0,food and drink,food tour,tier 3,0.0
+6978930,3.0,0.0,0.0,history and culture,cultural tour,tier 3,0.0
+6973983,4.0,10.0,0.000202,history and culture,cultural tour,tier 3,0.0005
+6973450,1.0,3.0,0.0,art and design,art workshop,tier 3,0.0
+6970037,0.0,0.0,0.0,history and culture,museum tour,tier 3,0.0
+6969661,1.0,0.0,0.0,food and drink,cooking class,tier 3,5e-05
+6965123,7.0,8.0,0.0001471,nature and outdoors,outdoor experience,tier 3,0.0005882
+6964988,0.0,3.0,0.0,art and design,art workshop,tier 3,0.0
+6964268,0.0,2.0,8.333e-05,art and design,art workshop,tier 3,0.0
+6963439,0.0,4.0,0.0001961,food and drink,cooking class,tier 3,0.001333
+6963367,6.0,6.0,0.0002449,food and drink,cooking class,tier 3,0.001186
+6963252,0.0,1.0,0.0,food and drink,tasting experience,tier2,0.0
+6963226,1.0,2.0,0.0001563,food and drink,cooking class,tier 3,0.0005128
+6962584,0.0,4.0,0.0,food and drink,cooking class,tier 3,0.0
+6962012,0.0,0.0,0.0,history and culture,cultural tour,tier 3,0.0
+6961947,0.0,0.0,0.0,history and culture,cultural tour,tier 3,0.0
+6959941,0.0,0.0,0.0,history and culture,cultural tour,tier 3,0.0
+6959801,1.0,0.0,0.0,food and drink,tasting experience,tier 3,0.0
+6959574,0.0,2.0,0.0,art and design,gallery tour,tier 3,0.0
+6959498,2.0,1.0,0.0,food and drink,food tour,tier 3,4e-05
+6957741,2.0,1.0,0.0,food and drink,food tour,tier 3,0.0
+6957702,1.0,0.0,0.0,food and drink,food tour,tier 3,0.0001951
+6954826,1.0,7.0,7.692e-05,art and design,art workshop,tier 3,1.923e-05
+6953110,5.0,1.0,0.0001493,history and culture,landmark tour,tier 3,4.464e-05
+6951370,11.0,0.0,1.5759999999999998e-05,nature and outdoors,water sport experience,tier 3,0.0
+6950145,2.0,5.0,0.000137,food and drink,food tour,tier 3,0.000625
+6946714,5.0,1.0,0.0001887,food and drink,food tour,tier 3,0.0001099
+6946479,2.0,1.0,0.0,food and drink,tasting experience,tier 3,0.0
+6944841,0.0,7.0,0.000155,art and design,art workshop,tier 3,0.00625
+6944797,0.0,5.0,0.0,art and design,art workshop,tier 3,0.008
+6944591,1.0,16.0,8.696000000000001e-05,art and design,art workshop,tier 3,0.01
+6944503,1.0,0.0,8.065e-05,food and drink,tasting experience,tier2,0.0
+6944369,0.0,0.0,0.0,nature and outdoors,water sport experience,tier 3,0.0
+6943942,0.0,1.0,0.0,history and culture,landmark tour,tier 3,0.0
+6943174,2.0,0.0,8.772000000000001e-05,food and drink,food tour,tier 3,0.0
+6942067,1.0,2.0,7.463e-05,food and drink,tasting experience,tier 3,0.0
+6940334,0.0,2.0,0.0,history and culture,cultural tour,tier 3,0.0
+6939473,1.0,1.0,0.0,art and design,art workshop,tier 3,0.0
+6939411,0.0,1.0,0.0,art and design,art workshop,tier 3,0.0
+6938650,0.0,0.0,0.0,food and drink,tasting experience,tier 3,0.0
+6938522,1.0,0.0,0.0,art and design,art workshop,tier 3,0.0
+6936326,0.0,0.0,0.0,history and culture,cultural tour,tier 3,0.0
+6936250,1.0,0.0,0.0,history and culture,cultural tour,tier 3,0.0
+6935823,1.0,0.0,0.0,art and design,art workshop,tier 3,0.0
+6934101,0.0,0.0,0.0,history and culture,cultural tour,tier 3,0.0
+6929714,0.0,0.0,0.0,food and drink,cooking class,tier 3,0.0
+6929346,0.0,0.0,0.0,art and design,art workshop,tier 3,0.0
+6927763,0.0,0.0,0.0,history and culture,cultural tour,tier 3,0.0
+6922416,5.0,1.0,5.155e-05,food and drink,tasting experience,tier2,0.0
+6921971,0.0,0.0,0.0,food and drink,tasting experience,tier2,0.0
+6921626,2.0,0.0,0.0,food and drink,tasting experience,tier2,0.0
+6921576,3.0,2.0,0.0,food and drink,cooking class,tier2,0.0
+6920805,2.0,0.0,0.0,food and drink,dining experience,tier2,0.0
+6915510,0.0,0.0,0.0,history and culture,landmark tour,tier 3,0.0
+6915480,4.0,4.0,0.0,food and drink,cooking class,tier 3,0.0
+6915316,0.0,0.0,0.0,nature and outdoors,water sport experience,tier 3,0.0
+6915311,2.0,0.0,0.0,food and drink,tasting experience,tier 3,0.0
+6915308,0.0,0.0,0.0,history and culture,cultural tour,tier 3,0.0
+6915302,0.0,0.0,0.0,history and culture,museum tour,tier 3,0.0
+6915297,1.0,5.0,0.0,food and drink,cooking class,tier 3,0.0
+6915280,1.0,0.0,0.0,history and culture,cultural tour,tier 3,0.0
+6914773,2.0,0.0,5.7140000000000005e-05,history and culture,cultural tour,tier 3,0.0
+6914771,6.0,0.0,0.0001302,history and culture,live performance,tier 3,0.0002451
+6914764,0.0,0.0,0.0,history and culture,landmark tour,tier 3,0.0
+6914600,6.0,15.0,0.0,food and drink,cooking class,tier2,0.005
+6909674,1.0,0.0,0.0,food and drink,cooking class,tier 3,0.0
+6907049,3.0,17.0,9.677e-05,art and design,art workshop,tier 3,0.01
+6904674,0.0,0.0,0.0,history and culture,cultural tour,tier 3,0.0
+6904352,4.0,0.0,2.347e-05,nature and outdoors,water sport experience,tier 3,8.13e-05
+6901920,0.0,0.0,0.0,history and culture,landmark tour,tier 3,0.0
+6901758,8.0,3.0,9.804e-05,food and drink,dining experience,tier2,0.0
+6901728,0.0,1.0,0.0001282,history and culture,landmark tour,tier 3,0.0
+6901692,3.0,0.0,0.0,history and culture,landmark tour,tier 3,0.0
+6899973,0.0,0.0,0.0,history and culture,cultural tour,tier 3,0.0
+6899747,2.0,0.0,0.0002469,art and design,shopping and fashion experience,tier 3,0.0
+6894004,0.0,0.0,0.0,history and culture,cultural tour,tier 3,0.0
+6892651,2.0,0.0,0.0,history and culture,cultural tour,tier 3,0.0
+6892159,2.0,0.0,0.0,history and culture,museum tour,tier 3,0.0
+6891902,9.0,1.0,0.0004706,history and culture,museum tour,tier 3,2.384e-05
+6891396,0.0,0.0,0.0,history and culture,museum tour,tier 3,0.0
+6891208,1.0,0.0,0.0,history and culture,landmark tour,tier 3,0.0
+6891137,0.0,0.0,0.0,food and drink,food tour,tier 3,0.0
+6890636,0.0,0.0,0.0,history and culture,cultural tour,tier 3,0.0
+6890482,1.0,0.0,0.0,history and culture,cultural tour,tier 3,0.0
+6888607,5.0,0.0,0.0,history and culture,landmark tour,tier 3,0.0
+6888581,32.0,62.0,0.0001337,history and culture,live performance,tier2,0.005
+6888481,0.0,0.0,0.0,food and drink,cooking class,tier 3,0.0
+6885424,9.0,3.0,6.884999999999999e-05,history and culture,cultural tour,tier 3,0.001037
+6880765,1.0,3.0,0.0,history and culture,landmark tour,tier 3,0.0
+6880602,0.0,0.0,0.0,art and design,art workshop,tier 3,0.0
+6878620,2.0,2.0,0.0,food and drink,tasting experience,tier 3,0.0
+6878543,0.0,0.0,0.0,food and drink,food tour,tier 3,0.0
+6878275,1.0,6.0,8.696000000000001e-05,food and drink,food tour,tier 3,0.0001667
+6876521,10.0,4.0,0.0,food and drink,food tour,tier 3,0.0
+6876399,5.0,4.0,0.0001754,food and drink,food tour,tier 3,0.0
+6875393,3.0,2.0,0.0,art and design,architecture tour,tier 3,0.0
+6875013,4.0,2.0,0.0,history and culture,museum tour,tier 3,0.0
+6874616,0.0,2.0,0.0,history and culture,museum tour,tier 3,0.0
+6869776,4.0,0.0,0.0,history and culture,cultural tour,tier 3,0.0
+6868019,23.0,3.0,0.0004925999999999999,history and culture,cultural tour,tier 3,2.4390000000000002e-05
+6866542,15.0,3.0,4.7619999999999995e-05,history and culture,landmark tour,tier 3,0.0
+6866338,1.0,5.0,0.0,history and culture,museum tour,tier 3,0.0
+6861598,1.0,0.0,0.0,history and culture,cultural tour,tier 3,0.0
+6857347,0.0,0.0,0.0,history and culture,cultural tour,tier 3,0.0
+6853192,1.0,2.0,0.0,history and culture,landmark tour,tier 3,0.0
+6851143,1.0,0.0,0.0,food and drink,dining experience,tier 3,5.556e-05
+6851060,1.0,3.0,0.00037039999999999995,food and drink,cooking class,tier 3,0.0
+6850891,0.0,0.0,0.0,food and drink,tasting experience,tier 3,0.0
+6849264,7.0,0.0,4.831e-05,food and drink,cooking class,tier 3,0.0
+6848875,0.0,0.0,0.0,history and culture,museum tour,tier 3,0.0
+6843907,8.0,13.0,0.0002273,history and culture,cultural tour,tier 3,0.0001667
+6842613,0.0,0.0,0.0,history and culture,cultural tour,tier 3,0.0
+6840496,2.0,2.0,0.0,art and design,art workshop,tier 3,0.0
+6838664,1.0,1.0,0.0,art and design,art workshop,tier 3,0.0
+6837060,5.0,4.0,0.0001923,history and culture,museum tour,tier 3,0.0004636
+6825685,4.0,0.0,0.0001042,food and drink,food tour,tier 3,0.0
+6822429,5.0,4.0,0.0,history and culture,landmark tour,tier 3,0.0
+6822417,1.0,0.0,0.0,history and culture,landmark tour,tier 3,0.0
+6822402,2.0,1.0,0.0,history and culture,landmark tour,tier 3,0.0
+6819951,3.0,2.0,0.0001087,history and culture,museum tour,tier 3,6.135e-05
+6817279,0.0,0.0,0.0,food and drink,food tour,tier 3,0.0
+6813931,0.0,0.0,0.0,history and culture,cultural tour,tier 3,0.0
+6813750,6.0,1.0,0.0,food and drink,food tour,tier 3,0.0
+6809971,0.0,2.0,0.0,history and culture,cultural tour,tier 3,0.0
+6804950,6.0,3.0,0.00016570000000000002,food and drink,tasting experience,tier 3,0.0
+6799707,4.0,0.0,0.0004,food and drink,tasting experience,tier 3,0.0001042
+6797541,0.0,0.0,0.0,history and culture,cultural tour,tier 3,0.0
+6797538,3.0,1.0,0.0,history and culture,museum tour,tier 3,0.0
+6797533,0.0,0.0,0.0,food and drink,food tour,tier 3,0.0
+6797524,58.0,20.0,0.0,food and drink,cooking class,tier 3,0.0
+6793674,27.0,5.0,2.432e-05,history and culture,cultural tour,tier 3,0.002353
+6793673,18.0,3.0,0.0001084,history and culture,cultural tour,tier 3,0.00018519999999999998
+6793658,7.0,2.0,0.00010200000000000001,history and culture,cultural tour,tier 3,0.000101
+6793297,1.0,3.0,9.709000000000001e-05,food and drink,tasting experience,tier 3,0.0
+6792976,2.0,0.0,0.0,food and drink,food tour,tier 3,0.0
+6792973,0.0,0.0,0.0,food and drink,food tour,tier 3,0.0
+6792969,2.0,0.0,0.0,food and drink,food tour,tier 3,0.0
+6792964,1.0,0.0,0.0,food and drink,food tour,tier 3,0.0
+6792962,0.0,0.0,0.0,food and drink,food tour,tier 3,0.0
+6790673,0.0,0.0,0.0,history and culture,cultural tour,tier 3,0.0
+6785180,2.0,0.0,0.0,history and culture,museum tour,tier 3,0.0
+6785177,0.0,0.0,0.0,history and culture,museum tour,tier 3,0.0
+6785173,4.0,1.0,0.0,history and culture,cultural tour,tier 3,0.0
+6785146,0.0,0.0,0.0,history and culture,museum tour,tier 3,0.0
+6785145,0.0,0.0,0.0,history and culture,museum tour,tier 3,0.0
+6785138,0.0,0.0,0.0,history and culture,museum tour,tier 3,0.0
+6785132,0.0,0.0,0.0,history and culture,museum tour,tier 3,0.0
+6785115,0.0,0.0,0.0,history and culture,museum tour,tier 3,0.0
+6785110,0.0,0.0,0.0,history and culture,museum tour,tier 3,0.0
+6782747,5.0,2.0,0.0,history and culture,cultural tour,tier2,0.0
+6779779,0.0,0.0,0.0,history and culture,museum tour,tier 3,0.0
+6777284,2.0,3.0,8.772000000000001e-05,history and culture,cultural tour,tier 3,0.002
+6776874,1.0,0.0,0.0,history and culture,landmark tour,tier 3,0.0
+6776498,1.0,0.0,0.0,art and design,art workshop,tier 3,0.0
+6771572,7.0,0.0,2.525e-05,history and culture,landmark tour,tier 3,0.00010200000000000001
+6771494,0.0,1.0,0.0,history and culture,landmark tour,tier 3,0.0
+6771427,0.0,1.0,0.0001099,history and culture,landmark tour,tier 3,0.0
+6771325,6.0,6.0,0.0,history and culture,landmark tour,tier 3,4.244000000000001e-05
+6771314,7.0,1.0,0.0,history and culture,cultural tour,tier 3,0.0
+6766868,7.0,11.0,0.00019480000000000002,food and drink,cooking class,tier 3,0.0
+6764948,29.0,3.0,0.00019130000000000001,history and culture,cultural tour,tier 3,0.0001429
+6764869,2.0,0.0,0.0,history and culture,cultural tour,tier 3,0.0
+6764865,0.0,0.0,0.0,history and culture,cultural tour,tier 3,0.0
+6762829,9.0,0.0,0.0002985,history and culture,landmark tour,tier 3,0.0001036
+6762282,32.0,11.0,9.501000000000001e-05,history and culture,cultural tour,tier 3,0.0001734
+6758857,1.0,4.0,0.0,food and drink,food tour,tier 3,0.0
+6755988,0.0,0.0,0.0,food and drink,tasting experience,tier 3,0.0
+6754290,0.0,0.0,0.0,history and culture,cultural tour,tier 3,0.0
+6754261,3.0,0.0,0.0001869,food and drink,cooking class,tier 3,0.0
+6754255,0.0,0.0,0.0,history and culture,cultural tour,tier 3,0.0
+6753924,0.0,1.0,0.0,history and culture,cultural tour,tier 3,0.0
+6751848,17.0,1.0,0.0,history and culture,cultural tour,tier 3,0.0002362
+6750677,0.0,0.0,0.0,history and culture,landmark tour,tier 3,0.0
+6749522,2.0,1.0,0.0,history and culture,cultural tour,tier 3,0.0
+6741240,6.0,4.0,3.396e-05,food and drink,dining experience,tier 3,0.0001
+6738534,5.0,5.0,5.556e-05,history and culture,landmark tour,tier 3,0.0
+6738300,2.0,0.0,0.0,history and culture,museum tour,tier 3,0.0
+6733687,3.0,1.0,0.0001667,art and design,art workshop,tier 3,0.0007143
+6727972,2.0,0.0,8.13e-05,history and culture,cultural tour,tier 3,0.0
+6724062,17.0,10.0,0.0001227,history and culture,museum tour,tier 3,2.838e-05
+6721995,5.0,0.0,0.0,food and drink,food tour,tier 3,0.0
+6721633,0.0,0.0,0.0,history and culture,cultural tour,tier 3,0.0
+6721179,6.0,15.0,0.00025,art and design,art workshop,tier 3,1.7539999999999998e-05
+6721054,3.0,5.0,0.00015869999999999998,food and drink,food tour,tier 3,0.0
+6708654,12.0,2.0,9.174e-05,history and culture,landmark tour,tier 3,0.0
+6706469,4.0,6.0,0.0,food and drink,food tour,tier 3,0.0
+6706468,11.0,5.0,0.0,food and drink,food tour,tier 3,0.0
+6706466,5.0,0.0,0.0,food and drink,food tour,tier 3,0.0
+6706465,2.0,0.0,6.944e-05,food and drink,food tour,tier 3,0.0
+6706462,5.0,0.0,0.0,food and drink,food tour,tier 3,0.0
+6706457,0.0,2.0,0.0,food and drink,food tour,tier 3,0.0
+6698600,11.0,1.0,5.952e-05,history and culture,cultural tour,tier 3,0.0
+6690205,0.0,0.0,0.0,art and design,art workshop,tier 3,0.0
+6688832,6.0,0.0,0.0001493,history and culture,cultural tour,tier 3,0.0
+6688774,23.0,0.0,6.667e-05,food and drink,food tour,tier 3,0.0005031
+6688670,23.0,4.0,6.944e-05,food and drink,cooking class,tier 3,6.711e-05
+6688490,5.0,6.0,0.0,food and drink,cooking class,tier 3,0.0
+6686297,2.0,0.0,0.0,history and culture,cultural tour,tier 3,0.0
+6685869,6.0,2.0,0.0,history and culture,landmark tour,tier 3,0.0
+6685520,13.0,3.0,4.566e-05,history and culture,landmark tour,tier 3,0.001
+6685472,4.0,1.0,0.0,food and drink,food tour,tier 3,0.0
+6685471,5.0,0.0,0.00018180000000000003,food and drink,food tour,tier 3,3.012e-05
+6685457,30.0,2.0,3.413e-05,food and drink,food tour,tier 3,6.0419999999999994e-05
+6685429,13.0,2.0,0.0,food and drink,food tour,tier 3,0.0
+6685420,2.0,1.0,0.0,food and drink,food tour,tier 3,0.0
+6685316,9.0,16.0,0.0,history and culture,cultural tour,tier 3,0.0
+6676493,1.0,0.0,0.0,history and culture,cultural tour,tier 3,0.0
+6660235,18.0,9.0,0.00016219999999999999,nature and outdoors,outdoor experience,tier2,0.00036229999999999997
+6650050,6.0,0.0,0.0002222,history and culture,cultural tour,tier 3,0.0
+6648591,0.0,0.0,0.0001205,history and culture,cultural tour,tier 3,0.0
+6640220,2.0,0.0,5.435e-05,history and culture,cultural tour,tier 3,0.0
+6639914,21.0,2.0,0.0,history and culture,landmark tour,tier 3,0.0
+6639451,15.0,3.0,0.0,history and culture,cultural tour,tier 3,0.0
+6639449,19.0,3.0,0.0,history and culture,landmark tour,tier 3,0.0
+6639273,27.0,5.0,7.782e-05,food and drink,food tour,tier2,0.0
+6633317,2.0,3.0,0.0,history and culture,cultural tour,tier 3,0.0
+6626976,2.0,0.0,0.0,history and culture,museum tour,tier 3,0.0
+6626972,2.0,0.0,0.0,history and culture,museum tour,tier 3,0.0
+6626968,1.0,0.0,0.0,history and culture,cultural tour,tier 3,0.0
+6626964,2.0,0.0,0.0,history and culture,museum tour,tier 3,0.0
+6625758,0.0,0.0,0.0,history and culture,landmark tour,tier 3,0.0
+6624281,2.0,2.0,0.0,history and culture,landmark tour,tier 3,4.808e-05
+6624264,4.0,3.0,0.0,history and culture,landmark tour,tier 3,0.0
+6623598,20.0,2.0,0.0,history and culture,landmark tour,tier 3,0.0
+6623584,11.0,0.0,0.0,history and culture,landmark tour,tier 3,0.0
+6617161,1.0,0.0,0.0,history and culture,cultural tour,tier 3,0.0
+6616311,5.0,1.0,9.615e-05,history and culture,landmark tour,tier 3,0.0001136
+6616269,3.0,1.0,0.0,history and culture,landmark tour,tier 3,0.0
+6616261,0.0,0.0,0.0,history and culture,landmark tour,tier 3,0.0
+6615317,31.0,7.0,0.0,history and culture,landmark tour,tier 3,0.0
+6615310,6.0,3.0,0.0,history and culture,landmark tour,tier 3,5.405e-05
+6615293,1.0,0.0,0.0,history and culture,landmark tour,tier 3,0.0
+6604143,2.0,0.0,0.0,history and culture,landmark tour,tier 3,0.0
+6603890,0.0,0.0,0.0,history and culture,cultural tour,tier 3,0.0
+6600354,0.0,0.0,0.0,history and culture,cultural tour,tier 3,0.0
+6596194,0.0,0.0,0.0,history and culture,cultural tour,tier 3,0.0
+6592745,57.0,14.0,8.361000000000001e-05,history and culture,landmark tour,tier 3,0.0001212
+6592720,5.0,2.0,0.0,history and culture,landmark tour,tier 3,0.0
+6592684,1.0,0.0,0.0,history and culture,landmark tour,tier 3,0.0
+6592678,0.0,0.0,0.0,history and culture,cultural tour,tier 3,0.0
+6592669,6.0,1.0,0.0002469,history and culture,landmark tour,tier 3,0.0
+6592651,0.0,0.0,0.0,history and culture,landmark tour,tier 3,0.0
+6592638,9.0,4.0,0.0001141,history and culture,landmark tour,tier 3,0.00036360000000000006
+6592623,9.0,1.0,0.0,history and culture,landmark tour,tier 3,0.0
+6584853,0.0,2.0,0.0,history and culture,museum tour,tier 3,0.0
+6584836,56.0,11.0,0.00031850000000000004,history and culture,museum tour,tier 3,8.163e-05
+6583062,4.0,0.0,0.0,food and drink,cooking class,tier 3,0.0
+6581471,2.0,1.0,0.0,history and culture,cultural tour,tier 3,0.0
+6574481,9.0,25.0,0.0,food and drink,food tour,tier2,0.0
+6571510,15.0,1.0,7.518999999999999e-05,history and culture,landmark tour,tier 3,0.0
+6567118,0.0,0.0,0.0,history and culture,landmark tour,tier 3,0.0
+6559756,2.0,0.0,0.0,history and culture,museum tour,tier 3,0.0
+6548749,36.0,12.0,7.673e-05,nature and outdoors,water sport experience,tier 3,9.321e-05
+6548422,4.0,2.0,0.0,history and culture,cultural tour,tier 3,0.0
+6546877,4.0,3.0,0.0,art and design,art workshop,tier 3,0.003077
+6545174,3.0,1.0,0.0,history and culture,cultural tour,tier 3,0.0
+6542375,3.0,0.0,0.0,history and culture,cultural tour,tier 3,0.0
+6538890,20.0,24.0,0.0001278,fitness and wellness,beauty experience,tier2,0.003125
+6534095,5.0,2.0,9.258999999999999e-05,history and culture,cultural tour,tier 3,0.0
+6524885,4.0,5.0,0.0,history and culture,landmark tour,tier 3,0.0
+6524582,5.0,1.0,7.634e-05,food and drink,food tour,tier 3,0.0
+6524580,13.0,2.0,9.901e-06,history and culture,landmark tour,tier 3,0.0
+6523047,2.0,1.0,0.0,history and culture,landmark tour,tier 3,0.0
+6517995,0.0,2.0,0.0,history and culture,live performance,tier2,0.0
+6517743,0.0,0.0,0.0,history and culture,landmark tour,tier 3,0.0
+6510164,2.0,0.0,0.0,history and culture,museum tour,tier 3,0.0
+6510163,1.0,0.0,0.0,history and culture,museum tour,tier 3,0.0
+6506869,4.0,2.0,2.7550000000000002e-05,history and culture,museum tour,tier 3,0.0
+6506868,5.0,2.0,4.739e-05,history and culture,cultural tour,tier 3,0.0
+6494718,19.0,25.0,0.0005556,history and culture,cultural tour,tier2,0.00018519999999999998
+6481283,9.0,4.0,0.0005128,history and culture,cultural tour,tier 3,0.0
+6480002,3.0,4.0,0.0,art and design,art workshop,tier 3,0.0
+6472492,1.0,6.0,0.0,history and culture,cultural tour,tier 3,0.0
+6462782,2.0,0.0,0.0,art and design,shopping and fashion experience,tier 3,0.0
+6461129,0.0,0.0,0.0,art and design,shopping and fashion experience,tier 3,0.0
+6441437,1.0,0.0,0.0,food and drink,tasting experience,tier 3,0.0
+6432838,2.0,2.0,0.0,history and culture,cultural tour,tier 3,0.0
+6424654,0.0,0.0,0.0,history and culture,cultural tour,tier 3,0.0
+6407408,14.0,8.0,0.0002358,history and culture,landmark tour,tier2,0.0
+6397364,0.0,0.0,0.0,history and culture,cultural tour,tier 3,0.0
+6385454,4.0,0.0,6.578999999999999e-05,art and design,art workshop,tier 3,0.0003125
+6382474,5.0,2.0,0.0,history and culture,cultural tour,tier 3,0.0
+6382192,6.0,2.0,0.0001538,art and design,art workshop,tier 3,4.167e-05
+6366035,6.0,5.0,5.7140000000000005e-05,art and design,art workshop,tier 3,0.0
+6357396,1.0,0.0,0.0,history and culture,cultural tour,tier 3,0.0
+6348443,0.0,5.0,0.0,art and design,art workshop,tier 3,0.0
+6304240,0.0,8.0,0.0001099,food and drink,food tour,tier2,0.0
+6299414,6.0,2.0,1.938e-05,art and design,shopping and fashion experience,tier 3,0.0001235
+6285021,6.0,0.0,0.0001351,history and culture,cultural tour,tier 3,0.0
+6277806,11.0,25.0,8.929e-05,art and design,art workshop,tier 3,0.0
+6272541,36.0,8.0,0.0,food and drink,food tour,tier2,0.0
+6261700,0.0,1.0,0.00025,history and culture,cultural tour,tier 3,2.32e-05
+6261687,0.0,0.0,0.0,art and design,shopping and fashion experience,tier 3,0.0
+6261682,0.0,0.0,0.0,history and culture,museum tour,tier 3,0.0
+6261665,0.0,0.0,0.0,history and culture,landmark tour,tier 3,0.0
+6258334,0.0,3.0,0.0,art and design,gallery tour,tier2,0.0
+6246670,0.0,0.0,0.0,history and culture,cultural tour,tier 3,0.0
+6224467,1.0,3.0,0.0,history and culture,live performance,tier 3,0.0
+6224223,3.0,0.0,0.0,food and drink,tasting experience,tier 3,0.0
+6220996,11.0,6.0,0.00013759999999999998,food and drink,tasting experience,tier2,0.001333
+6216689,37.0,8.0,5.556e-05,history and culture,cultural tour,tier 3,0.00015869999999999998
+6204540,62.0,77.0,7.547e-05,art and design,art workshop,tier2,0.0
+6187237,0.0,0.0,0.0,history and culture,cultural tour,tier 3,0.0
+6146865,2.0,1.0,8.403000000000001e-05,food and drink,food tour,tier 3,0.0
+6143223,15.0,3.0,0.000137,art and design,art workshop,tier 3,0.0
+6110263,9.0,2.0,9.174e-05,food and drink,tasting experience,tier 3,0.0
+6109734,110.0,28.0,0.0001145,history and culture,landmark tour,tier 3,0.0008333
+6108844,8.0,4.0,0.0,art and design,gallery tour,tier2,0.0
+6108767,38.0,32.0,0.0001538,food and drink,cooking class,tier2,0.000375
+6108236,195.0,18.0,0.0001613,history and culture,museum tour,tier 3,0.002946
+6106923,0.0,0.0,0.0,history and culture,museum tour,tier 3,0.0
+6106752,11.0,14.0,4.425e-05,food and drink,food tour,tier2,0.0009524000000000001
+6104405,42.0,3.0,0.0,food and drink,food tour,tier 3,0.0
+6104317,15.0,4.0,0.0001418,food and drink,food tour,tier 3,0.0
+6103550,44.0,8.0,0.0001786,history and culture,landmark tour,tier 3,0.0001786
+6101634,2.0,0.0,0.0,history and culture,museum tour,tier 3,0.0
+6101535,1.0,1.0,0.0,art and design,shopping and fashion experience,tier 3,0.0
+6101478,15.0,5.0,5.9170000000000004e-05,history and culture,museum tour,tier 3,0.0
+6101364,20.0,30.0,0.0,food and drink,tasting experience,tier2,0.0
+6101326,0.0,0.0,0.0,history and culture,cultural tour,tier 3,0.0
+6101290,0.0,0.0,0.0,history and culture,museum tour,tier 3,0.0
+6101230,11.0,0.0,4.5050000000000004e-05,history and culture,cultural tour,tier 3,0.0
+6098588,2.0,1.0,0.0,history and culture,cultural tour,tier 3,0.0
+6098587,3.0,1.0,0.0,history and culture,cultural tour,tier 3,0.0
+6098586,19.0,5.0,0.0002174,history and culture,cultural tour,tier 3,0.0
+6098584,5.0,0.0,0.0,food and drink,food tour,tier 3,0.0
+6098582,11.0,3.0,0.0,food and drink,food tour,tier 3,0.0003509
+6098580,2.0,0.0,0.0,history and culture,cultural tour,tier 3,0.0
+6098579,5.0,3.0,0.0,history and culture,cultural tour,tier 3,0.0
+6098574,21.0,2.0,0.0,history and culture,cultural tour,tier 3,0.0
+6098570,13.0,4.0,7.634e-05,history and culture,cultural tour,tier 3,0.0
+6097855,1.0,0.0,0.0,history and culture,cultural tour,tier 3,0.0
+6097846,0.0,0.0,0.0,history and culture,cultural tour,tier 3,0.0
+6094251,0.0,0.0,0.0,history and culture,cultural tour,tier 3,0.0
+6094245,4.0,5.0,0.00025,history and culture,cultural tour,tier 3,0.00020979999999999998
+6094242,0.0,0.0,0.0,food and drink,food tour,tier 3,0.0
+6094240,0.0,0.0,0.0,food and drink,food tour,tier 3,0.0
+6094237,17.0,3.0,0.0,history and culture,landmark tour,tier 3,0.0
+6094209,0.0,0.0,0.0,history and culture,cultural tour,tier 3,0.0
+6094195,0.0,2.0,0.0,history and culture,cultural tour,tier 3,0.0
+6094098,1.0,2.0,0.0,history and culture,cultural tour,tier 3,0.0
+6090577,3.0,0.0,0.0,history and culture,museum tour,tier 3,0.0
+6089703,12.0,11.0,0.0,art and design,gallery tour,tier2,0.0
+6088926,9.0,1.0,6.383e-05,history and culture,landmark tour,tier 3,0.0004054
+6088873,10.0,3.0,9.804e-05,food and drink,food tour,tier 3,0.0
+6085092,6.0,0.0,0.0,history and culture,cultural tour,tier 3,0.0
+6085087,1.0,0.0,0.0001667,history and culture,museum tour,tier 3,0.0
+6035150,17.0,18.0,0.0001613,food and drink,food tour,tier 3,0.0
+6022724,12.0,28.0,7.326e-05,fitness and wellness,workout experience,tier2,0.0001887
+6001648,55.0,33.0,0.0,art and design,shopping and fashion experience,tier2,0.0
+6001645,59.0,41.0,2.137e-05,food and drink,dining experience,tier2,0.0001875
+5991176,6.0,8.0,0.0,history and culture,cultural tour,tier2,0.0
+5964935,10.0,3.0,0.0,food and drink,dining experience,tier 3,0.0
+5928440,4.0,7.0,0.0,art and design,art workshop,tier2,0.0
+5899055,86.0,20.0,8.889e-05,history and culture,cultural tour,tier 3,0.001429
+5884513,1.0,0.0,0.0,history and culture,cultural tour,tier 3,0.0
+5815476,5.0,14.0,0.00019109999999999998,art and design,art workshop,tier2,0.0
+5815471,16.0,3.0,0.0,history and culture,museum tour,tier 3,0.0
+5728760,12.0,14.0,5.222e-05,art and design,art workshop,tier2,0.0
+5725382,32.0,22.0,9.967e-05,food and drink,cooking class,tier 3,7.143e-05
+5701491,7.0,3.0,0.0,food and drink,tasting experience,tier2,0.0
+5684738,4.0,4.0,6.536e-05,food and drink,food tour,tier 3,0.0
+5657584,3.0,6.0,0.0,food and drink,cooking class,tier2,0.0
+5636115,3.0,3.0,0.0005405,history and culture,cultural tour,tier 3,0.0
+5633573,33.0,25.0,0.0,art and design,gallery tour,tier2,0.0
+5627965,14.0,1.0,0.0,art and design,shopping and fashion experience,tier2,0.0
+5565945,25.0,35.0,0.0001563,food and drink,tasting experience,tier2,0.0
+5565925,28.0,42.0,0.0,food and drink,food tour,tier2,0.0
+5563442,25.0,29.0,0.0,art and design,art workshop,tier2,0.0
+5560720,21.0,5.0,0.0,food and drink,tasting experience,tier 3,0.0
+5539543,0.0,0.0,0.0,food and drink,tasting experience,tier 3,0.0
+5512195,11.0,13.0,0.0,food and drink,tasting experience,tier2,0.0
+5505650,16.0,4.0,0.0001351,history and culture,landmark tour,tier 3,0.001463
+5501240,10.0,17.0,0.0,art and design,art workshop,tier 3,2.717e-05
+5494866,60.0,16.0,0.0001133,history and culture,cultural tour,tier 3,8.442e-05
+5431756,22.0,5.0,0.0,history and culture,cultural tour,tier 3,0.0
+5423945,0.0,1.0,0.0,art and design,gallery tour,tier 3,0.0
+5409831,14.0,1.0,0.0,art and design,art workshop,tier 3,0.0
+5397654,2.0,0.0,0.00025,art and design,art workshop,tier 3,0.0
+5379232,1.0,0.0,0.0,food and drink,tasting experience,tier 3,0.0
+4894199,3.0,7.0,0.0001163,art and design,art workshop,tier 3,0.0
+4868535,0.0,0.0,0.0,history and culture,live performance,tier 3 legacy,0.0
+4786597,3.0,0.0,0.0,art and design,shopping and fashion experience,tier 3 legacy,0.0
+4749425,0.0,0.0,0.0,history and culture,cultural tour,tier 3 legacy,0.0
+4726700,7.0,2.0,9.615e-05,food and drink,food tour,tier 3 legacy,0.0
+4673079,6.0,0.0,7.246e-05,art and design,shopping and fashion experience,tier 3 legacy,0.0
+4663168,6.0,4.0,0.0,art and design,architecture tour,tier 3 legacy,0.0
+4587091,8.0,4.0,0.0,history and culture,cultural tour,tier 3 legacy,0.0
+4556264,2.0,0.0,0.0,history and culture,cultural tour,tier 3 legacy,0.0
+4525718,4.0,0.0,0.0,art and design,art workshop,tier 3 legacy,0.0
+4482689,109.0,20.0,6.652e-05,food and drink,food tour,tier 3 legacy,0.0003846
+4471474,22.0,1.0,6.329e-05,history and culture,museum tour,tier 3,0.0
+4385902,23.0,7.0,0.0001105,art and design,shopping and fashion experience,tier 3 legacy,0.0007407
+4377428,49.0,9.0,0.0,history and culture,museum tour,tier 3 legacy,0.0
+4355701,13.0,1.0,0.0,history and culture,cultural tour,tier 3 legacy,0.0005263
+4100934,8.0,1.0,0.0,art and design,art workshop,tier 3 legacy,0.0001471
+3958112,25.0,7.0,0.0001038,history and culture,cultural tour,tier 3 legacy,0.0003256
+3938656,7.0,0.0,0.0,history and culture,cultural tour,tier 3 legacy,0.0
+3883908,17.0,1.0,0.0,food and drink,tasting experience,tier 3 legacy,0.0
+3841197,44.0,7.0,4.405e-05,food and drink,dining experience,tier 3 legacy,9.174e-05
+3802684,4.0,5.0,0.0,art and design,art workshop,tier 3 legacy,0.0
+3729742,14.0,6.0,0.0001942,history and culture,museum tour,tier 3 legacy,0.0
+3659330,14.0,9.0,0.000106,history and culture,cultural tour,tier 3 legacy,0.00017649999999999998
+3639042,2.0,0.0,0.0004545,history and culture,museum tour,tier 3 legacy,0.0
+3571495,45.0,3.0,0.0001176,food and drink,food tour,tier 3 legacy,6.726e-05
+3549307,41.0,12.0,0.0,history and culture,landmark tour,tier 3 legacy,0.0
+3225273,16.0,5.0,0.0002439,food and drink,cooking class,tier 3 legacy,0.0006364000000000001
+3169142,24.0,3.0,0.0,food and drink,cooking class,tier 3 legacy,0.002
+3124814,45.0,5.0,9.346e-05,history and culture,museum tour,tier 3 legacy,0.00012200000000000001
+3117459,46.0,11.0,0.0001145,art and design,shopping and fashion experience,tier 3 legacy,0.0008333
+2945122,3.0,9.0,0.0,history and culture,cultural tour,tier 3 legacy,0.0
+2934454,15.0,16.0,7.547e-05,nature and outdoors,outdoor experience,tier 3 legacy,0.0
+2767714,2.0,0.0,0.0,history and culture,cultural tour,tier 3 legacy,0.0
+2691240,2.0,0.0,0.0,food and drink,food tour,tier 3 legacy,0.0
+2665826,85.0,33.0,0.0001717,art and design,shopping and fashion experience,tier 3 legacy,0.008333
+2583818,2.0,0.0,0.0,history and culture,cultural tour,tier 3 legacy,0.0
+2575246,2.0,0.0,0.0,history and culture,cultural tour,tier 3 legacy,0.0
+2564339,28.0,9.0,0.0,history and culture,cultural tour,tier 3 legacy,0.0
+2389586,10.0,8.0,0.0,history and culture,cultural tour,tier 3 legacy,0.0006557000000000001
+2263940,91.0,27.0,7.653e-05,food and drink,food tour,tier 3 legacy,0.003667
+2035905,0.0,0.0,0.0,food and drink,tasting experience,tier 3 legacy,0.0
+1947924,8.0,1.0,0.00012200000000000001,history and culture,cultural tour,tier 3 legacy,4.8780000000000004e-05
+1823544,1.0,0.0,0.0,history and culture,cultural tour,tier 3 legacy,0.0
+1798554,2.0,3.0,6.135e-05,history and culture,cultural tour,tier 3 legacy,0.00019539999999999998
+1782406,1.0,8.0,0.0001471,history and culture,cultural tour,tier 3 legacy,0.0
+1755555,9.0,3.0,0.0,history and culture,cultural tour,tier 3 legacy,0.0
+1656001,10.0,11.0,0.0,history and culture,cultural tour,tier 3 legacy,0.0
+1612153,0.0,0.0,0.0,history and culture,museum tour,tier 3 legacy,0.0
+1603298,2.0,0.0,0.0,food and drink,food tour,tier 3 legacy,0.0
+1593391,0.0,0.0,0.0,food and drink,food tour,tier 3 legacy,0.0
+1518272,9.0,6.0,0.0,art and design,art workshop,tier 3 legacy,0.0
+1498848,3.0,4.0,0.0002128,art and design,gallery tour,tier 3 legacy,0.0002
+1487325,8.0,5.0,0.0,food and drink,tasting experience,tier 3 legacy,0.00023439999999999998
+1333491,11.0,5.0,0.0,art and design,art workshop,tier 3 legacy,0.0
+1325461,6.0,2.0,0.0,history and culture,cultural tour,tier 3 legacy,0.0
+1289186,23.0,6.0,0.00016389999999999997,food and drink,cooking class,tier 3 legacy,0.0029409999999999996
+1287570,40.0,7.0,9.901e-05,food and drink,cooking class,tier 3 legacy,9.615e-05
+1262426,137.0,39.0,7.042e-05,history and culture,cultural tour,tier 3 legacy,9.274e-06
+1222811,9.0,9.0,0.00046879999999999996,history and culture,cultural tour,tier 3 legacy,0.0
+1212934,0.0,0.0,0.0,history and culture,cultural tour,tier 3 legacy,0.0
+1207249,5.0,1.0,0.0,history and culture,cultural tour,tier 3 legacy,0.0
+1187585,10.0,0.0,2.469e-05,food and drink,cooking class,tier 3 legacy,0.0004444
+1176540,5.0,1.0,0.0,food and drink,tasting experience,tier 3 legacy,0.0
+1175579,20.0,1.0,0.0,history and culture,cultural tour,tier 3 legacy,0.0
+1173482,17.0,3.0,0.0,food and drink,food tour,tier 3 legacy,0.0
+1155888,15.0,5.0,0.0001075,history and culture,cultural tour,tier 3 legacy,0.0
+1146334,1.0,0.0,0.0,history and culture,cultural tour,tier 3 legacy,0.0005714
+1120070,54.0,15.0,5.8139999999999996e-05,history and culture,cultural tour,tier 3 legacy,0.0
+1117776,7.0,0.0,0.0,history and culture,cultural tour,tier 3 legacy,0.0
+1102209,0.0,0.0,0.0,history and culture,cultural tour,tier 3 legacy,0.0
+1100071,0.0,0.0,0.0,history and culture,cultural tour,tier 3 legacy,0.0
+1036423,0.0,2.0,0.0,food and drink,food tour,tier 3 legacy,0.0
+1007736,6.0,0.0,0.0,history and culture,cultural tour,tier 3 legacy,0.0
+996105,14.0,4.0,5.7470000000000004e-05,history and culture,cultural tour,tier 3 legacy,0.0
+991990,3.0,0.0,0.0,history and culture,cultural tour,tier 3 legacy,0.0
+980101,11.0,0.0,3.165e-05,history and culture,cultural tour,tier 3 legacy,0.0
+972731,0.0,0.0,0.0,art and design,architecture tour,tier 3 legacy,0.0
+939239,1.0,0.0,0.0,history and culture,cultural tour,tier 3 legacy,0.0
+929690,5.0,2.0,0.0,history and culture,museum tour,tier 3 legacy,0.0
+909365,7.0,1.0,0.0001389,history and culture,cultural tour,tier 3 legacy,0.0
+881740,5.0,4.0,5.348e-05,food and drink,tasting experience,tier 3 legacy,0.00033329999999999997
+859980,48.0,17.0,0.0003125,history and culture,cultural tour,tier 3 legacy,0.0
+846004,11.0,4.0,0.0,history and culture,cultural tour,tier 3 legacy,0.0
+831664,30.0,18.0,0.0001316,art and design,art workshop,tier 3 legacy,8.696000000000001e-05
+807666,2.0,0.0,0.0,history and culture,cultural tour,tier 3 legacy,0.0
+800660,2.0,0.0,0.0,history and culture,cultural tour,tier 3 legacy,0.0
+746460,15.0,1.0,0.0002521,history and culture,cultural tour,tier 3 legacy,0.0
+744113,31.0,9.0,0.0001036,food and drink,tasting experience,tier 3 legacy,0.0001546
+744112,4.0,5.0,0.0,food and drink,food tour,tier 3 legacy,0.0
+727185,13.0,10.0,0.00019050000000000002,art and design,art workshop,tier 3 legacy,0.0002778
+711702,28.0,1.0,0.0,history and culture,landmark tour,tier 3 legacy,0.0006666999999999999
+711372,11.0,0.0,0.0,food and drink,food tour,tier 3 legacy,0.0
+701994,61.0,21.0,0.0002146,art and design,art workshop,tier 3 legacy,0.0008333
+685335,10.0,0.0,0.0,history and culture,cultural tour,tier 3 legacy,0.0
+670485,57.0,21.0,0.0002479,history and culture,museum tour,tier 3 legacy,0.002059
+642985,7.0,0.0,0.0001333,unknown,unknown,tier 3 legacy,0.0
+634994,3.0,1.0,0.0,nature and outdoors,flying experience,tier 3 legacy,0.0001198
+586496,20.0,4.0,0.0004286,history and culture,museum tour,tier 3 legacy,0.0
+571791,10.0,11.0,0.000101,food and drink,tasting experience,tier 3 legacy,0.0
+565433,34.0,11.0,0.0,food and drink,tasting experience,tier 3 legacy,0.00034090000000000005
+453339,24.0,4.0,0.00016570000000000002,history and culture,museum tour,tier 3 legacy,0.009167
+443278,89.0,23.0,0.0001351,history and culture,landmark tour,tier 3 legacy,0.006666999999999999
+400785,8.0,2.0,0.0001527,food and drink,cooking class,tier 3 legacy,0.0025
+377040,5.0,0.0,0.0001389,history and culture,cultural tour,tier 3 legacy,0.0
+376384,8.0,4.0,0.0,history and culture,cultural tour,tier 3 legacy,0.0
+372184,8.0,8.0,0.0001235,history and culture,cultural tour,tier 3 legacy,6.098e-05
+363169,99.0,14.0,0.00010609999999999999,history and culture,museum tour,tier 3 legacy,0.0016669999999999999
+362854,43.0,3.0,3.992e-05,food and drink,cooking class,tier 3 legacy,0.000765
+350692,6.0,4.0,0.000303,art and design,shopping and fashion experience,tier 3 legacy,6.173e-05
+340289,24.0,6.0,0.0002469,history and culture,museum tour,tier 3 legacy,0.0
+337824,6.0,4.0,0.0,fitness and wellness,workout experience,tier 3 legacy,0.0
+326460,7.0,3.0,0.0,art and design,shopping and fashion experience,tier 3 legacy,0.0
+316667,5.0,1.0,0.0,art and design,art workshop,tier 3 legacy,0.0
+316250,0.0,0.0,0.0,history and culture,museum tour,tier 3 legacy,0.0
+310252,0.0,0.0,0.0,history and culture,cultural tour,tier 3 legacy,0.0
+279858,6.0,0.0,9.434e-05,food and drink,food tour,tier 3 legacy,0.0001235
+279656,3.0,1.0,0.0001754,food and drink,food tour,tier 3 legacy,2.217e-05
+224044,0.0,1.0,0.0,history and culture,landmark tour,tier 3 legacy,0.0
+217609,2.0,6.0,0.0005357,history and culture,cultural tour,tier 3 legacy,5.556e-05
+203715,13.0,0.0,0.0001887,food and drink,tasting experience,tier 3 legacy,0.0001429
+187743,40.0,14.0,0.0001408,art and design,shopping and fashion experience,tier 3 legacy,0.00046879999999999996
+172829,28.0,6.0,0.00018020000000000002,history and culture,landmark tour,tier 3 legacy,0.0015
+167635,2.0,4.0,0.0,history and culture,cultural tour,tier 3 legacy,0.0
+165686,37.0,14.0,6.211e-05,art and design,art workshop,tier 3 legacy,0.0005556
+153475,11.0,2.0,0.0002062,history and culture,cultural tour,tier 3 legacy,0.0002273
+146368,13.0,3.0,3.774e-05,history and culture,cultural tour,tier 3 legacy,0.0001429
+143158,7.0,3.0,0.0,fitness and wellness,beauty experience,tier 3 legacy,0.0
+137019,95.0,6.0,0.0001048,history and culture,museum tour,tier2,0.008909
+120089,0.0,0.0,0.0,history and culture,cultural tour,tier 3 legacy,0.0
+110867,3.0,2.0,0.0,fitness and wellness,workout experience,tier 3 legacy,0.0
+107062,90.0,42.0,0.0001493,food and drink,cooking class,tier 3 legacy,0.0016669999999999999
+103458,15.0,11.0,0.0,art and design,art workshop,tier 3 legacy,0.0
+100538,10.0,0.0,0.00021510000000000002,food and drink,tasting experience,tier 3 legacy,0.0002679
+97713,0.0,0.0,0.0,art and design,art workshop,tier 3 legacy,0.0
+93901,30.0,4.0,0.0002367,food and drink,cooking class,tier 3 legacy,0.001915
+84318,4.0,3.0,0.0,food and drink,food tour,tier 3 legacy,0.0
+79039,67.0,18.0,6.536e-05,food and drink,tasting experience,tier 3 legacy,0.0003053
+75785,5.0,4.0,0.0,art and design,art workshop,tier 3 legacy,0.0
+72598,43.0,8.0,0.00016219999999999999,fitness and wellness,workout experience,tier 3 legacy,0.0001449
+64103,5.0,0.0,0.0,food and drink,cooking class,tier 3 legacy,0.0
+59235,7.0,1.0,0.0,history and culture,cultural tour,tier 3 legacy,0.0
+59234,4.0,1.0,0.00023810000000000001,history and culture,cultural tour,tier 3 legacy,0.0
+46987,9.0,1.0,8.929e-05,history and culture,cultural tour,tier 3 legacy,0.0
+23635,9.0,3.0,0.0002667,food and drink,tasting experience,tier 3 legacy,0.0
+8694,14.0,4.0,0.0,fitness and wellness,workout experience,tier 3 legacy,0.0
+7078,17.0,1.0,0.0,food and drink,food tour,tier 3 legacy,0.0009434
+349,5.0,2.0,0.0001429,food and drink,food tour,tier 3 legacy,0.0
